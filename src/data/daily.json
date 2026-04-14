@@ -1,0 +1,25 @@
+{
+  "videoId": "daily-2026-01-24",
+  "content": {
+    "word": "garner",
+    "definition": "A granary; a store of grain.",
+    "pronunciation": "/ˈɡɑː.nə/"
+  },
+  "media": {
+    "backgroundType": "video",
+    "backgroundUrl": "staticFile(\"/downloads/daily-video-1769256290091.mp4\")",
+    "audioUrl": "staticFile(\"/downloads/daily-audio-1769256292321.mp3\")",
+    "audioVolume": 0.5
+  },
+  "styling": {
+    "template": "minimal",
+    "primaryColor": "#222222",
+    "secondaryColor": "#FFFFFF",
+    "fontFamily": "Inter"
+  },
+  "timing": {
+    "durationInSeconds": 15,
+    "wordDisplayStart": 0,
+    "definitionDisplayStart": 3
+  }
+}

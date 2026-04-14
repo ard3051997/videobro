@@ -1,0 +1,27 @@
+{
+  "videoId": "batch2-tsundoku",
+  "content": {
+    "word": "Tsundoku",
+    "definition": "Buying books and not reading them. Period.",
+    "pronunciation": "",
+    "etymology": "Tsundoku, a Japanese term, is often romantically portrayed as a sign of intellectual curiosity and a deep appreciation for literature.",
+    "example": "Tsundoku is, at its core, a form of self-deception. Those unread books are not trophies of intellectual achievement; they are monuments to procrastination and unfulfilled potential."
+  },
+  "media": {
+    "backgroundType": "video",
+    "backgroundUrl": "staticFile(\"/downloads/b2-v-tsundoku-1770818641488.mp4\")",
+    "audioUrl": "staticFile(\"/downloads/b2-a-tsundoku-1770818644949.mp3\")",
+    "audioVolume": 0.5
+  },
+  "styling": {
+    "template": "minimal",
+    "primaryColor": "#222222",
+    "secondaryColor": "#FFFFFF",
+    "fontFamily": "sans-serif"
+  },
+  "timing": {
+    "durationInSeconds": 15,
+    "wordDisplayStart": 0,
+    "definitionDisplayStart": 2
+  }
+}
